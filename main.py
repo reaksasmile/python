@@ -84,5 +84,6 @@ print("Pass:", (df["result"] == "Pass").sum())
 print("Fail:", (df["result"] == "Fail").sum())
 print("Average Attendance:", round(df["attendance"].mean(), 2), "%")
 print("hello world")
+print("hello everyone")
 
 print("\nCharts saved successfully in charts folder!")
